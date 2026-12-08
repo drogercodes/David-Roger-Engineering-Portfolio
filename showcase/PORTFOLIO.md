@@ -1,4 +1,4 @@
-# Technical portfolio | TalentTekPro
+# Technical portfolio | David Roger
 
 ## Glutenous
 Problem: retail camera reads and unreliable product images can degrade the scanning experience.

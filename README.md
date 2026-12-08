@@ -1,6 +1,6 @@
 # David Roger | Software Engineering Showcase
 
-Prepared for Junior Full Stack Software Engineer review. Private evaluation only; no redistribution.
+Selected engineering and QA work for recruitment review. Source excerpts remain the property of their respective rights holders; no general reuse license is granted.
 
 ## Start here
 
@@ -26,6 +26,6 @@ This repository contains selected, isolated source samples only. Full production
 
 ## Candidate materials
 
-- [Tailored resume](showcase/RESUME.md)
+- [Engineering resume](showcase/RESUME.md)
 - [Technical portfolio](showcase/PORTFOLIO.md)
 - [Test evidence](showcase/TEST-RESULTS.md)
