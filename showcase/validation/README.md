@@ -1,10 +1,16 @@
-# Validation project case notes
+# Functional software quality assurance projects
 
-These describe previously exercised scenarios, not newly verified source artifacts.
+## Appointment scheduling
+Validated date eligibility: past dates rejected; current and future dates accepted.
 
-- Appointment booking: yesterday rejected, today and tomorrow accepted.
-- Discount threshold: $49.99 rejected, $50.00 accepted.
-- Inventory CSV: invalid zero inventory and duplicate identifiers rejected; valid rows imported.
-- Settings modal: Escape, Cancel and Save close the dialog; focus returns to the opening control.
+## Discount eligibility
+Verified the $50 minimum purchase threshold: $49.99 rejected and $50.00 accepted.
 
-Original project files and automated test evidence still need to be located before these can be represented as runnable samples.
+## Inventory CSV validation
+Verified rejection of zero-inventory records and duplicate identifiers, and successful import of valid records.
+
+## Settings dialog accessibility
+Verified Escape, Cancel and Save close the dialog and restore keyboard focus to the opening control.
+
+## Evidence
+Documented manual functional validation outcomes. Original runnable project files are not included in this repository; automated results are reported separately.

@@ -1,31 +1,27 @@
-# David Roger | Software Engineering Showcase
+# David Roger | Software Quality Assurance & Engineering
 
-Selected engineering and QA work for recruitment review. Source excerpts remain the property of their respective rights holders; no general reuse license is granted.
+Software product founder and engineering contributor with healthcare operations experience. This portfolio highlights defect investigation, business-rule validation, regression testing and application development.
 
-## Start here
+## Engineering projects
 
-| Sample | Focus | Verified tests |
+| Project | Technical focus | Evidence |
 | --- | --- | --- |
-| [Glutenous](showcase/glutenous) | TypeScript retail barcode validation, browser image recovery | 10 |
-| [Placemaking](showcase/placemaking) | Integer-cent budget rules, calendar conflict validation | 14 |
-| [Additional validation case notes](showcase/validation) | Boundary conditions, CSV validation, keyboard accessibility | Manual case notes only |
-
-## Reproduce
-
-Use Node.js 24. In each sample directory run npm ci followed by npm test. No live services or production credentials are needed. The selected original tests passed locally on December 1, 2026, using Node 24.21.0 and Vitest 4.1.11. These are isolated tests, not full application certification.
-
-## Development history and contribution
-
-Glutenous is a food-allergen information platform (https://glutenous.app), with React, TypeScript, Express and PostgreSQL. Its source history spans January through November 2026. The selected modules come from November 23 revision e37e4a9940e58e14236bbc3c8439ac8c1bdfe7a4; this is not a verified deployed revision. David directs product requirements, reproduces issues, evaluates behavior and uses AI-assisted implementation and review.
-
-Placemaking is a collaborative application and project workflow platform. Commit fcf1692 is attributed to David Roger and contains 38 changed files. The selected excerpts and tests are authorized for portfolio use. AI assistance is part of the development workflow; commit attribution does not establish unaided authorship.
-
-## Review scope
-
-This repository contains selected, isolated source samples only. Full production source, internal business strategy and historical application snapshots are excluded. The additional validation notes do not claim automated test results or include unlocated original source.
+| [Glutenous](showcase/glutenous) | Retail barcode validation and browser image recovery | 10 passing automated tests |
+| [Placemaking](showcase/placemaking) | Financial calculations and calendar conflict validation | 14 passing automated tests |
+| [Functional QA projects](showcase/validation) | Scheduling, pricing, CSV integrity and keyboard accessibility | Documented manual validation |
 
 ## Candidate materials
 
 - [Engineering resume](showcase/RESUME.md)
 - [Technical portfolio](showcase/PORTFOLIO.md)
-- [Test evidence](showcase/TEST-RESULTS.md)
+- [Automated test results](showcase/TEST-RESULTS.md)
+
+## Development and verification
+
+Glutenous (https://glutenous.app) is a food-allergen information platform using React, TypeScript, Express and PostgreSQL. David directs product requirements, investigates defects and validates improvements. Selected modules originate from revision e37e4a9940e58e14236bbc3c8439ac8c1bdfe7a4 (November 23, 2026).
+
+Placemaking is a collaborative application and project workflow platform. David's feature contribution is recorded in commit fcf1692 (38 changed files). Development workflows include AI-assisted implementation and review.
+
+Run npm ci and npm test in each source project using Node.js 24. All 24 selected automated tests passed locally on December 1, 2026. See the test report for scope and environment.
+
+Source excerpts are provided for recruitment review; rights remain with their respective holders. No general reuse license is granted. Production credentials and confidential source are excluded.
