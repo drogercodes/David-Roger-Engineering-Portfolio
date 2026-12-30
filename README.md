@@ -10,6 +10,12 @@ Software product founder and engineering contributor with healthcare operations 
 | [Placemaking](showcase/placemaking) | Financial calculations and calendar conflict validation | 14 passing automated tests |
 | [Functional QA projects](showcase/validation) | Scheduling, pricing, CSV integrity and keyboard accessibility | Documented manual validation |
 
+## AI application development: Celia
+
+Designed and developed Celia, Glutenous's AI household assistant, including personalized meal and shopping workflows, conversational intent handling, and a customizable 2D avatar. Validated the integrated Beta 2 candidate in isolated Preview; full public launch pending.
+
+The 24 selected automated tests in this public portfolio cover the existing source excerpts below, not the full private Beta 2 candidate.
+
 ## Candidate materials
 
 - [Engineering resume](showcase/RESUME.md)
